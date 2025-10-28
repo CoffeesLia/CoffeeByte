@@ -95,7 +95,7 @@ VITE_API_BASE=http://localhost:5000/api
 ✅ Design leve, responsivo e temático.
 
 ---
-
+<!--
 ## 📸 Capturas (estilo Coffee)
 
 <p align="center">
@@ -106,8 +106,8 @@ VITE_API_BASE=http://localhost:5000/api
 </p>
 
 > *Imagens ilustrativas — substitua pelas capturas reais do seu projeto.*
-
 ---
+!-->
 
 ## 🔧 Melhorias Futuras
 
